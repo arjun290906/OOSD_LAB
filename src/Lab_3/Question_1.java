@@ -5,7 +5,7 @@ import java.util.*;
 class HotelServiceTask extends Thread {
     String serviceName;
     int roomNo;
-    public HotelServiceTask(String serviceName,int roomNo) {
+    public HotelServiceTask(String serviceName,int roomNo)
         this.serviceName = serviceName;
         this.roomNo = roomNo;
     }
